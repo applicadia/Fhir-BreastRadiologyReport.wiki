@@ -25,4 +25,4 @@ CIMPL files that are generated manually are stored here.
 Someday Html IG pages will be stored here.
 
 ### CIMPL/spec
-CIMPL Objective FHIRbase files are stored here. These fieles are copied from the CIMPL project (https://github.com/standardhealth/shr_spec) and have not been modified in any substantive way.
+CIMPL Objective FHIRbase files are stored here. These fiels are copied from the CIMPL project (https://github.com/standardhealth/shr_spec) and have not been modified in any substantive way.
