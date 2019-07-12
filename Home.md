@@ -22,7 +22,7 @@ CIMPL files generated from Model Lab are stored here.
 CIMPL files that are generated manually are stored here.
 
 ### CIMPL/Pages
-Someday Html IG pages will be stored here.
+Someday HTML IG pages will be stored here.
 
 ### CIMPL/spec
-CIMPL Objective FHIRbase files are stored here. These fiels are copied from the CIMPL project (https://github.com/standardhealth/shr_spec) and have not been modified in any substantive way.
+CIMPL Objective FHIR base files are stored here. These files are copied from the CIMPL project (https://github.com/standardhealth/shr_spec) and have not been modified in any substantive way.
